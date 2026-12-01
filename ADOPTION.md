@@ -54,8 +54,8 @@ Times are estimates for one person working part-time.
    keeps redirects). Still to do: register a domain (`ai-transparent.org` or
    `.dev`) and the PyPI name `ai-transparent` before announcing anything.
 2. **Publish the repo.** Done: private repo created, template links to the
-   real spec, author set in `LICENSE`, full CC0 text in `LICENSE-DOCS.md`.
-   Still to do: switch the repo to public at launch.
+   real spec, author set in `LICENSE`, full CC0 text in `LICENSE-DOCS.md`,
+   and the repo is public (so seed repos' links to the spec work).
 3. **Review everything.** Done (`review: full`).
 4. **One-page website** (half a day). Placeholder live at
    https://ai-transparent.pages.dev (Cloudflare Pages, direct upload of
