@@ -48,15 +48,15 @@ Times are estimates for one person working part-time.
 
 ### Phase 1: Ready to show (1–2 days)
 
-1. **Claim the name** (30 min). Name decided: **AI-Transparent**. Register the
-   GitHub org, a domain (`ai-transparent.org` or `.dev`), and the PyPI name
-   `ai-transparent` before announcing anything.
-2. **Publish the repo** (1 hour). Create a GitHub org, push this folder, and
-   replace `SPEC_URL` in `templates/AI-TRANSPARENT.md` with the real link.
-   Replace `[AUTHOR]` in `LICENSE`, and put the full CC0 text in `LICENSE-DOCS.md`.
-3. **Review everything** (2 hours). Read every file, then change
-   `review: none` to `review: full` in this repo's own `AI-TRANSPARENT.md`.
-   Doing that publicly is the first live demonstration of the pledge.
+1. **Claim the name** (30 min). Name decided: **AI-Transparent**. The GitHub
+   org name `ai-transparent` is taken by an unrelated, inactive org, so the
+   repo lives at `ARS183/ai-transparent` for now (a later transfer to an org
+   keeps redirects). Still to do: register a domain (`ai-transparent.org` or
+   `.dev`) and the PyPI name `ai-transparent` before announcing anything.
+2. **Publish the repo.** Done: private repo created, template links to the
+   real spec, author set in `LICENSE`. Still to do: put the full CC0 text in
+   `LICENSE-DOCS.md`, then switch the repo to public at launch.
+3. **Review everything.** Done (`review: full`).
 4. **One-page website** (half a day). The slogan, the two-sided pledge, the
    badge, a copy button. GitHub Pages is enough.
 

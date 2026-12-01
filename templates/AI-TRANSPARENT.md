@@ -22,7 +22,7 @@ The maintainers of this repository reviewed this work and are responsible for it
 
 ## Our pledge
 
-We follow the [AI-Transparent pledge v0.1](SPEC_URL):
+We follow the [AI-Transparent pledge v0.1](https://github.com/ARS183/ai-transparent/blob/main/SPEC.md):
 
 1. **Disclose.** We say plainly how AI was used.
 2. **Own it.** A human reviews and is accountable for what we publish.
