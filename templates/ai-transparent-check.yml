@@ -1,0 +1,22 @@
+# Copy to .github/workflows/ai-transparent-check.yml
+# Checks that AI-TRANSPARENT.md exists and is valid, and warns if the
+# declared level is "human" while commit trailers credit an AI tool.
+# Also copy scripts/ai_transparent.py into your repo (standard library only).
+name: AI-Transparent check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history so trailers can be read
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python3 scripts/ai_transparent.py check
