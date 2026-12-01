@@ -69,13 +69,15 @@ Badges:
 
 Keep it. AI-Transparent maps onto AI-DECLARATION.md, the AI Usage Scale, and the Linux kernel's `Assisted-by:` trailer ([crosswalk](SPEC.md#8-crosswalk-to-other-schemes)). Add the **Respect** pledge to your project. None of the schemes we reviewed include it.
 
-## Not code?
+## Research, papers, and other writing
 
-Use the one-line statement in papers, posts, slides, or PR descriptions:
+The pledge works the same way for papers, theses, datasets, and posts. Use one line in your acknowledgments or AI-use statement, next to whatever wording your venue requires:
 
 ```
-AI-Transparent v0.1 · level: assisted · tools: Claude (editing) · review: full
+AI-Transparent v0.1 · level: assisted · tools: Claude (language editing) · review: full
 ```
+
+For reviewers and editors, **Respect** means judging a manuscript on its scholarship. A disclosed AI use that the venue allows is never, by itself, a reason to score it lower. See [SPEC §6.1](SPEC.md#61-research-and-writing) for examples covering papers, theses, datasets, and review reports.
 
 ---
 

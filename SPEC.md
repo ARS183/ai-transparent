@@ -125,6 +125,54 @@ AI-Transparent v0.1 · level: assisted · tools: Claude (editing) · review: ful
 
 This works in an acknowledgments section, a blog footer, a PR description, or a slide.
 
+### 6.1 Research and writing
+
+The pledge applies to papers, theses, datasets, reports, and other writing as it does to code.
+
+**The venue's policy comes first.** Journals, conferences, universities, and funders often set their own AI rules: required disclosure wording, where the statement goes, and which uses are allowed at all. Follow those first. The AI-Transparent line goes next to the required statement and never replaces it. Declaring a level honestly doesn't make that use acceptable where the venue forbids it.
+
+**Say whether AI touched the research or only the writing.** In research, the substance (ideas, data, analysis, results, interpretation) matters more than the wording. A plain sentence after the one-line statement should make clear which of these AI was involved in.
+
+**Examples**
+
+A paper where AI only edited the language (acknowledgments or AI-use statement):
+
+```
+AI-Transparent v0.1 · level: assisted · tools: Claude (language editing) · review: full
+We used Claude to edit the language of the manuscript. It did not contribute to the
+study design, data, analysis, or conclusions. The authors reviewed all edits and take
+full responsibility for the content.
+```
+
+A paper whose text and analysis code had different levels:
+
+```
+AI-Transparent v0.1 · text: assisted · analysis code: co-created · review: full
+Claude suggested edits to the text and wrote parts of the analysis scripts. The authors
+checked every script against the results reported here. The code repository's
+AI-TRANSPARENT.md gives details.
+```
+
+A thesis (in the preface or the declaration of originality, next to any wording the university requires):
+
+```
+AI-Transparent v0.1 · level: assisted · tools: Claude (literature search, editing) · review: full
+```
+
+A dataset (in its README or datasheet):
+
+```
+AI-Transparent v0.1 · labels: co-created · review: partial
+An AI model proposed the initial labels. Two annotators corrected them, and 20% of the
+corrected labels were checked by a third annotator.
+```
+
+**Accountability stays with the authors.** An AI tool is never listed as an author, which most publisher policies already require. *Own it* means the named authors stand behind every claim, including the parts AI helped with.
+
+**Respect, for reviewers and editors.** Reviewers, editors, examiners, and committees who adopt the pledge judge a manuscript on its scholarship. A disclosed AI use that the venue allows is never, by itself, a reason for a lower score or a rejection. When a use breaks the venue's rules, it is handled under those rules, the same way for every submission, and the author who disclosed it honestly is not treated as having done something shameful.
+
+**Reviewers' own AI use.** Many venues forbid uploading confidential manuscripts to AI tools. A reviewer who adopts the pledge follows those rules and discloses any AI use the venue allows, for example: `AI-Transparent v0.1 · level: assisted · tools: grammar checker on my own report text · review: full`.
+
 ---
 
 ## 7. Combining with a license
