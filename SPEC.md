@@ -141,7 +141,7 @@ Do **not** edit the text of MIT or any other license to add AI terms. A modified
 
 ## 8. Crosswalk to other schemes
 
-AI-Transparent is designed to sit alongside existing schemes, not replace them. The mappings below are approximate. Check each scheme's own definitions.
+AI-Transparent is designed to sit alongside existing schemes, not replace them. This crosswalk is **unofficial**: it has not been reviewed or endorsed by the schemes listed. The mappings are approximate, so check each scheme's own definitions.
 
 | AI-Transparent | AI-DECLARATION.md | AI Usage Scale | Linux kernel |
 |---|---|---|---|

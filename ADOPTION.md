@@ -26,7 +26,20 @@ tooling**. aidecl lists git-history estimation as "planned", so ship the tooling
 early (Phase 4, step 10). The badge-only schemes were not checked in detail, so
 say "none of the schemes we checked", never "the only one".
 
+**Prior art to credit:** the AI Usage Scale's original [manifesto](https://github.com/karauda/ai-usage-scale/blob/main/docs/history/manifesto-2026-07.md)
+(July 2026; retired from their homepage in v1.3.0 on 2026-10-11 and kept in
+their archive) made the same diagnosis we do: people who disclose AI use get
+penalized, so silence wins ("There is no shameful level. There is only an
+undeclared one."). Its answer is a scale whose levels don't rank each other,
+and it asks only creators to act ("Declare your level"). AI-Transparent's
+addition is the reader-side commitment. Always credit the manifesto when
+making the "not a shame" argument.
+
 Treat every other scheme as a partner: "keep your scale, add our pledge."
+
+**Decision (2026-12-01): AI-Transparent stays an independent pledge.** It keeps
+its own name, four levels, and site, works alongside the other schemes, and
+credits their prior work. It does not merge into another scheme.
 
 Pitch in one sentence:
 
@@ -74,7 +87,10 @@ Times are estimates for one person working part-time.
    consider adding a Respect clause? Happy to link to you." Two allies are
    worth more than two rivals.
 7. **Write the essay.** Title idea: *"Stop punishing people for telling the
-   truth about AI."* Use real examples: the Linux kernel debate over
+   truth about AI."* It must credit the AI Usage Scale manifesto and the
+   disclosure-paradox study it cites, since both made this argument first.
+   The essay's own contribution is the reader-side half: what reviewers and
+   readers commit to. Use real examples: the Linux kernel debate over
    `Assisted-by` trailers ([kernel policy](https://docs.kernel.org/process/coding-assistants.html),
    [July 2026 RFC thread](https://lkml.iu.edu/2607.0/03178.html)), and projects
    reported to forbid AI-credit trailers (verify each example against the
