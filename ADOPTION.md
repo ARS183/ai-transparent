@@ -57,8 +57,12 @@ Times are estimates for one person working part-time.
    real spec, author set in `LICENSE`. Still to do: put the full CC0 text in
    `LICENSE-DOCS.md`, then switch the repo to public at launch.
 3. **Review everything.** Done (`review: full`).
-4. **One-page website** (half a day). The slogan, the two-sided pledge, the
-   badge, a copy button. GitHub Pages is enough.
+4. **One-page website** (half a day). Placeholder live at
+   https://ai-transparent.pages.dev (Cloudflare Pages, direct upload of
+   `site/`). At launch, replace it with the full page (slogan, two-sided
+   pledge, badge, copy button). To update it, upload `site/` again as a new
+   deployment of the `ai-transparent` project, or connect the repo to Pages
+   for automatic deploys.
 
 ### Phase 2: Seed (2–4 weeks)
 
